@@ -4,7 +4,7 @@ import { socials } from '../constants/index'
 const Footer = () => {
   return (
     <footer>
-                <h1>TESTE DE PR</h1>
+                <h1>TESTE DE PR 2.0</h1>
         <div className='container py-10'>
             <div className='flex w-full max-md:flex-col'>
                 <div className='small-compact flex flex-1 flex-wrap items-center justify-center gap-5'>
