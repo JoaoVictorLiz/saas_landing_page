@@ -11,6 +11,7 @@ import Footer from './sections/Footer'
 const App = () => {
   return (
     <main className='overflow-hidden'>
+      <h1>TESTE ABC</h1>
       <Header/>
       <Hero/>
       <Features/>
